@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idee Corretora de Seguros</title>
+    <style>
+        /* Reset e Estilos Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Seções */
+        section {
+            padding: 60px 10%;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,51,102,0.8), rgba(0,51,102,0.8)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 10%;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #003366;
+            border-bottom: 2px solid #ffcc00;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 40px 10%;
+            font-size: 0.9rem;
+        }
+
+        footer strong {
+            color: white;
+        }
+
+        .privacy-link {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header { flex-direction: column; }
+            nav ul { margin-top: 15px; }
+            nav ul li { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Idee Corretora</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#politicas">Privacidade</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Protegendo o que é importante para você</h2>
+        <p>Segurança e confiança com a Idee Corretora de Seguros.</p>
+    </section>
+
+    <section id="quem-somos">
+        <h2>Quem Somos</h2>
+        <p>A <strong>Idee Corretora de Seguros LTDA</strong> atua no mercado com o objetivo de oferecer as melhores soluções em proteção patrimonial e pessoal. Com sede em Araras/SP, nossa consultoria é focada em entender as necessidades específicas de cada cliente, garantindo tranquilidade e suporte nos momentos que você mais precisa.</p>
+    </section>
+
+    <section id="servicos" style="background-color: #fff;">
+        <h2>Nossos Serviços</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Seguro de Automóveis</h3>
+                <p>Proteção completa para seu veículo contra roubo, furto e colisões.</p>
+            </div>
+            <div class="service-card">
+                <h3>Seguro Residencial</h3>
+                <p>Garanta a segurança do seu lar e da sua família com coberturas exclusivas.</p>
+            </div>
+            <div class="service-card">
+                <h3>Seguro de Vida</h3>
+                <p>Planejamento e cuidado para o futuro de quem você ama.</p>
+            </div>
+            <div class="service-card">
+                <h3>Seguro Empresarial</h3>
+                <p>Soluções sob medida para proteger o seu negócio e patrimônio.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="politicas">
+        <h2>Políticas de Privacidade</h2>
+        <p>A Idee Corretora de Seguros LTDA está comprometida com a proteção de seus dados pessoais. Coletamos informações apenas para a finalidade de cotação e emissão de apólices junto às seguradoras parceiras, seguindo rigorosamente as normas da LGPD (Lei Geral de Proteção de Dados). Seus dados não são compartilhados com terceiros para fins publicitários sem seu consentimento.</p>
+    </section>
+
+    <footer>
+        <p><strong>Idee Corretora de Seguros LTDA</strong></p>
+        <p>CNPJ: 08.286.371/0001-93</p>
+        <p>Avenida Torque, 10 - Jardim Belvedere</p>
+        <p>Araras - SP | CEP: 13601-056</p>
+        <br>
+        <p>&copy; 2024 Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
